@@ -15,6 +15,10 @@ Le clausule relative le funzionan sintatticamiente come sustantivi.
 
 ## Concordanza
 
+### Omission del Pronome Soggetto
+
+In general, le pronomina le non sono obbligatoiamiente presenti inde le frasi, tuttavia, le deven precedere tutti i verbi le particelle clitici che l'esprimen la persona verbale e, indel caso de la terza persona, lo genere. Istoricamiente le derivaro da le fuorme cuorte ed atone de le pronomina soggetto.
+
 ### Concordanza innela Terza Persona
 
 Innela terza persona plural, el non è siempre necessaia la concordanza tra lo verbo e lo soggetto, donde te tu puoi impiegar la forma de la terza persona singolar se lo soggetto el non è animato. Le due l'è possibili in esto caso.
