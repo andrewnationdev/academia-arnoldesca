@@ -28,3 +28,6 @@ Queste pronomina l'ha la funzion d'oggetto diretto od indiretto, di complemiento
 | essi, esse    | -                 | gli                         | ci, vi, ve, ce | -         |
 
 Le fuorme tuoniche 'e seguen lo verbo o l'apparen dopo le preposizioni.
+
+## Pronomina Indefinite
+Qualche pronomina indefinite le son: ***nessun(o)***, ***qualcun(o)***, ***poco***, ***vario***, ***diverso***, ***parecchio***, ***tanto***, ***molto***, ***troppo***, ***tutto***, ***ogni***, ***alcun(o)***, ***altro***, ***ognuno***, ***qualcosa***, ***nulla***, ***niente***, ***uno***. Le possen averci la funzion di aggettivo o pronome.
