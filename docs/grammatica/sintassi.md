@@ -7,7 +7,9 @@ La sintassi e regole di costruzion di proposizioni semplici e complesse in arnol
 ## Sintagma Nominal
 
 ## Uso dei Articoli Determinativi
-- L'uso dei articoli determinativi prima dei sostantivi proprii, come le nomina de le persone, de compagnie, ecc. l'è opzional, però l'è commun. a.e.: _L'Android l'è un sistiema operativo popolar_ o _L'Anne e lo Miguel i son una coppia_.
+- L'uso dei articoli determinativi prima dei sostantivi proprii, come le nomina de le persone, de compagnie, ecc. l'è opzional, però l'è commun. 
+
+a.e.: _L'Android l'è un sistiema operativo popolar_ o _L'Anne e lo Miguel i son una coppia_.
 
 ## Clausula e Struttura di Clausula
 ### Clausule Relative
