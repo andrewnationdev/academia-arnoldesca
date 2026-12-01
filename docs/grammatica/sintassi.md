@@ -2,6 +2,13 @@
 
 La sintassi e regole di costruzion di proposizioni semplici e complesse in arnoldesco.
 
+## Sintagme
+
+## Sintagma Nominal
+
+## Uso dei Articoli Determinativi
+- L'uso dei articoli determinativi prima dei sostantivi proprii, come le nomina de le persone, de compagnie, ecc. l'è opzional, però l'è commun. a.e.: _L'Android l'è un sistiema operativo popolar_ o _L'Anne e lo Miguel i son una coppia_.
+
 ## Clausula e Struttura di Clausula
 ### Clausule Relative
 Le clausule relative le son clausule che la modifica un sustantivo indela clausula principale e la si riferisce ad esso co l'aiuto dun pronome relativo e li principali 'i son ***che*** e ***cui***. ***Che*** el si usa quando lo sustantivo a cui el pronome el si riferisce l'è lo soggetto o l'oggetto diretto indela clausa relativa. Tuttavia, se l'è l'oggetto indiretto o preceduto da una preposizion, ciò l'è, a l'interno dun sintagma preposizional, donde el si usa ***cui***.
