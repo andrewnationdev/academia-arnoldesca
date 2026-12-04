@@ -1,6 +1,6 @@
 ---
 slug: anastasia-tradotta-arnoldesco
-title: Anastasia: Una Vuolta in Diciembre - Tradotta in Arnoldesco
+title: Anastasia - Una Vuolta in Diciembre - Tradotta in Arnoldesco
 authors: [andrew]
 tags: [cultura]
 ---
