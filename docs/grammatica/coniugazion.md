@@ -1,18 +1,70 @@
 # Coniugazione Verbal
 
-## Li Verbi Ausiliari ESSE ed AVERE
-Li verbi ausiliari più importanti li son messi qui sotto:
+## Esse(re)
 
-Presente de l'Indicativo
+| Persone    | Presente  | Preterito Perfetto | Preterito Imperfetto | Futuro |
+| ---------- | --------- | ------------------ | -------------------- | ------ |
+| eo         | son       | fui                | era, iera            | sarò   |
+| tu         | è, sei    | fosti              | iere                 | sarai  |
+| egli, ella | è         | fu                 | era, iera            | sarà   |
+| noi        | semo      | fummo              | eramo, eravamo       | saremo |
+| voii       | siete     | foste              | erate                | sarete |
+| elli, elle | son, enno | foro               | eran, ieran          | saran  |
 
-| Persona    | Esse           | Avere (ausiliare)    | C'avere (possession)     |
-| ---------- | -------------- | -------------------- | ------------------------ |
-| eo         | i son          | i ho                 | i c'ho                   |
-| tu         | t'è, tu sei    | t'hai                | tu c'hai                 |
-| egli, ella | l'è            | l'ha                 | el c'ha, la c'ha         |
-| noi        | no semo        | no avemo, no abbiamo | no c'avemo, no c'abbiamo |
-| voi        | vo siete       | vo avete             | vo c'avete               |
-| elli, elle | li son, le son | l'han                | li c'han, le c'han       |
+| Persone    | Condizional | Presente Cong. | Imperfetto Cong. | Piuperfetto |
+| ---------- | ----------- | -------------- | ---------------- | ----------- |
+| eo         | seria       | sia            | fossi            | era stato   |
+| tu         | serie       | sia            | fossi            | iere stato  |
+| egli, ella | seria       | sia            | fosse            | era stato   |
+| noi        | seriamo     | siamo          | fossemo          | eramo stati |
+| voii       | seriate     | siate          | foste            | erate stati |
+| elli, elle | seria(n)    | sano           | fossero          | eran stati  |
+
+| Persone | Imperativo Aff. | Imperativo Neg |
+| ------- | --------------- | -------------- |
+| Tu      | sia             | non esse(re)   |
+| Voi     | siate           | non siate      |
+
+| Forme              | Terminazioni                   |
+| ------------------ | ------------------------------ |
+| Infinitivo Pieno   | essere                         |
+| Infinitivo Ridotto | esser, essé, esse              |
+| Participio Pieno   | stato                          |
+| Participio Ridotto | -                              |
+| Gerundio           | essendo, sendo, siendo, stando |
+
+## Aver(e)
+
+| Persone    | Presente       | Preterito Perfetto | Preterito Imperfetto | Futuro |
+| ---------- | -------------- | ------------------ | -------------------- | ------ |
+| eo         | ho, aggio      | ebbi               | avia                 | avrò   |
+| tu         | hai            | avesti             | avie                 | avrai  |
+| egli, ella | ha             | ebbe               | avia                 | avrà   |
+| noi        | avemo, abbiamo | avemmo             | aviamo               | avremo |
+| voii       | avete          | aveste             | aviate               | avrete |
+| elli, elle | han            | ebbero             | avia(n)              | avran  |
+
+| Persone    | Condizional | Presente Cong. | Imperfetto Cong. | Piuperfetto  |
+| ---------- | ----------- | -------------- | ---------------- | ------------ |
+| eo         | avria       | abbia, aggia   | avessi           | avia avuto   |
+| tu         | avrie       | abbia, aggia   | avessi           | avie avuto   |
+| egli, ella | avria       | abbia, aggia   | avesse           | avia avuto   |
+| noi        | avriamo     | abbiamo        | avessemo         | aviamo avuto |
+| voii       | avriate     | abbiate        | aveste           | aviate avuto |
+| elli, elle | avria(n)    | abbiano        | avessero         | avian avuto  |
+
+| Persone | Imperativo Aff. | Imperativo Neg |
+| ------- | --------------- | -------------- |
+| Tu      | abbia, aggia    | non avere      |
+| Voi     | abbiate         | non abbiate    |
+
+| Forme              | Terminazioni |
+| ------------------ | ------------ |
+| Infinitivo Pieno   | avere        |
+| Infinitivo Ridotto | aver, avé    |
+| Participio Pieno   | avuto, auto  |
+| Participio Ridotto | -            |
+| Gerundio           | avendo       |
 
 ## Paradigma di Coniugazione General
 
